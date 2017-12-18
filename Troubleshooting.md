@@ -1,6 +1,6 @@
 Though Auremo is usually easy to set up and use, there are some issues that frequently pop up in user feedback.
 
-## Auremo is connected, but the music collection is empty or incomplete.
+### Auremo is connected, but the music collection is empty or incomplete.
 
 This can happen in both MPD and Mopidy, for different but related reasons.
 
@@ -24,7 +24,7 @@ command_blacklist =
 
 As discussed above, getting rid of this problem is a top priority in future Auremo versions.
 
-## Auremo crashes while fetching the music database
+### Auremo crashes while fetching the music database
 
 (Note: this should no longer happen. Which, of course, I've said every time after I've fixed this.)
 
